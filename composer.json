@@ -1,0 +1,11 @@
+{
+    "name": "skupov/training_program",
+    "type": "project",
+    "authors": [
+        {
+            "name": "vadim010975",
+            "email": "vadim010975@mail.ru"
+        }
+    ],
+    "require": {}
+}
