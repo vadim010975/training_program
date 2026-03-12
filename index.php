@@ -5,7 +5,7 @@ use App\Api;
 
 require $_SERVER['DOCUMENT_ROOT'] . '/autoload.php';
 
-if (empty($_GET)) {
+if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     Api::getAll();
 }
 
@@ -16,7 +16,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST')
     } else {
         header("Access-Control-Allow-Origin: *");
         header($_SERVER["SERVER_PROTOCOL"] . " 400 Bad Request");
-        http_response_code(400);
     }
 }
 
